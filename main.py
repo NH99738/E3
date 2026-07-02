@@ -22,6 +22,6 @@ for i in range(1, 4):
 print(f"Heads: {heads}, Tails: {tails}")
 
 if heads > tails:
-    print("You won")
+    print(f"{name} won!")
 else:
-    print("You lose")
+    print(f"{name} lose!")
