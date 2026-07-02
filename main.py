@@ -1,8 +1,8 @@
 import random
 
-# print("Who are you?")
-# name = input("> ")
-# print(f"Hello, {name}!")
+print("Who are you?")
+name = input("> ")
+print(f"Hello, {name}!")
 
 heads = 0
 tails = 0
